@@ -34,11 +34,110 @@
 
     <!--Fourth book details-->
     <book>
-        <title>The Love Hypothesis</title>
-        <author>Ali Hazelwood</author>
+        <title>The Hobbit</title>
+        <author>J.R.R. Tolkien</author>
+        <genre>Fantasy</genre>
+        <price>$14.99</price>
+        <ISBN>9780547928227</ISBN>
+    </book>
+
+    <!--Fifth book details-->
+    <book>
+        <title>1984</title>
+        <author>George Orwell</author>
+        <genre>Science Fiction</genre>
+        <price>$10.99</price>
+        <ISBN>9780451524935</ISBN>
+    </book>
+
+    <!--Sixth book details-->
+    <book>
+        <title>Pride and Prejudice</title>
+        <author>Jane Austen</author>
         <genre>Romance</genre>
+        <price>$8.99</price>
+        <ISBN>9780141439518</ISBN>
+    </book>
+
+    <!--Seventh book details-->
+    <book>
+        <title>Three Men in a Boat</title>
+        <author>Jerome K. Jerome</author>
+        <genre>Comedy</genre>
+        <price>$9.49</price>
+        <ISBN>9780140437504</ISBN>
+    </book>
+
+    <!--Eighth book details-->
+    <book>
+        <title>Treasure Island</title>
+        <author>Robert Louis Stevenson</author>
+        <genre>Adventure</genre>
+        <price>$11.99</price>
+        <ISBN>9780141321004</ISBN>
+    </book>
+
+    <!--Ninth book details-->
+    <book>
+        <title>Gone Girl</title>
+        <author>Gillian Flynn</author>
+        <genre>Thriller</genre>
+        <price>$13.99</price>
+        <ISBN>9780307588371</ISBN>
+    </book>
+
+    <!--Tenth book details-->
+    <book>
+        <title>Sapiens</title>
+        <author>Yuval Noah Harari</author>
+        <genre>World History</genre>
+        <price>$18.99</price>
+        <ISBN>9780062316097</ISBN>
+    </book>
+
+    <!--Eleventh book details-->
+    <book>
+        <title>Prisoners of Geography</title>
+        <author>Tim Marshall</author>
+        <genre>Geography</genre>
+        <price>$16.99</price>
+        <ISBN>9781783962433</ISBN>
+    </book>
+
+    <!--Twelfth book details-->
+    <book>
+        <title>Dracula</title>
+        <author>Bram Stoker</author>
+        <genre>Horror</genre>
+        <price>$9.99</price>
+        <ISBN>9780141439846</ISBN>
+    </book>
+
+    <!--Thirteenth book details-->
+    <book>
+        <title>The Martian</title>
+        <author>Andy Weir</author>
+        <genre>Science Fiction</genre>
         <price>$15.99</price>
-        <ISBN>0593336828</ISBN>
+        <ISBN>9780553418026</ISBN>
+    </book>
+
+    <!--Fourteenth book details-->
+    <book>
+        <title>Romeo and Juliet</title>
+        <author>William Shakespeare</author>
+        <genre>Romance</genre>
+        <price>$7.99</price>
+        <ISBN>9780743477116</ISBN>
+    </book>
+
+    <!--Fifteenth book details-->
+    <book>
+        <title>Jurassic Park</title>
+        <author>Michael Crichton</author>
+        <genre>Adventure</genre>
+        <price>$14.49</price>
+        <ISBN>9780345538987</ISBN>
     </book>
 
 <!--close main root element-->

@@ -1,5 +1,4 @@
-<!--declaring what version of xml and encoding is being used-->
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?> <!--declaring what version of xml and encoding is being used-->
 
 <!--main root element used-->
 <bookstore>
@@ -29,6 +28,15 @@
         <genre>Fantasy</genre>
         <price>$24.99</price>
         <ISBN>9780747591078</ISBN>
+    </book>
+
+    <!--Fourth book details-->
+    <book>
+        <title>The Love Hypothesis</title>
+        <author>Ali Hazelwood</author>
+        <genre>Romance</genre>
+        <price>$15.99</price>
+        <ISBN>0593336828</ISBN>
     </book>
 
 <!--close main root element-->

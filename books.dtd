@@ -1,0 +1,10 @@
+<!--(item+) simply means >=1 elements possible-->
+<!--# means >= 0 elements possible-->
+<!--PCDATA means text content within an element-->
+<!element bookstore (book+)>
+<!element book (title, author, genre, price, ISBN)>
+<!element title (#PCDATA)>
+<!element author (#PCDATA)>
+<!element genre (#PCDATA)>
+<!element price (#PCDATA)>
+<!element ISBN (#PCDATA)>

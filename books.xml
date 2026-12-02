@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?> <!--declaring what version of xml and encoding is being used-->
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<!DOCTYPE bookstore SYSTEM "books.dtd">
 
 <!--main root element used-->
 <bookstore>

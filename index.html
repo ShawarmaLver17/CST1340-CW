@@ -11,76 +11,241 @@
             <h1>The Reading Corner</h1>
             <p>Your friendly neighbourhood bookstore</p>
         </header>
+
         <nav>
-            <a href="index.html">Home</a>
+            <a href="index.html">Our Products</a>
             <a href="books.xml">Our Collection of Books</a>
         </nav>
-        <main>
 
-            <!--main description section-->
-            <section>
-                <h2>About the Reading Corner</h2>
-                <p>The Reading Corner is an experimental online bookstore
-                   designed to bringing readers closer to books they adore.
-                   From timeless classics to modern bestsellers, we have
-                   something for everyone!
-                </p>
-            </section>
+        <div class="container">
 
-            <!--genre section-->
-            <section>
-                <h2>Our tailored genres</h2>
-                <p>We offer a wide variety of literary genres, check them out:</p>
+            <!--code for sidebar options-->
+            <aside class="sidebar">
+                <h2>Our details</h2>
                 <ul>
-                    <li>Fantasy</li>
-                    <li>Science Fiction</li>
-                    <li>Romance</li>
-                    <li>Comedy</li>
-                    <li>Adventure</li>
-                    <li>Thriller</li>
-                    <li>World History</li>
-                    <li>Geography</li>
-                    <li>Horror</li>
+                    <li><a href="#top-sellers">Top Sellers</a></li>
+                    <li><a href="#genres">Our Genres</a></li>
+                    <li><a href="#opening-hours">Opening Hours</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+
                 </ul>
-                </p>
-            </section>
+                <!--about us section - section can be collapsed-->
+                <details class="about-us">
+                    <summary>About Us</summary>
+                    <p>
+                        The Reading Corner is an experimental online bookstore designed to bringing readers closer to books they adore. 
+                        From timeless classics to modern bestsellers, we have something for everyone!
+                    </p>
+                </details>
+            </aside>
 
-            <!--Opening hours section-->
-            <section>
-                <h2>Opening Hours</h2>
-                <table>
-                    <tr>
-                        <th>Day</th>
-                        <th>Opening Hours</th>
-                        <th>Closing Hours</th>
-                    </tr>
-                    <tr>
-                        <td>Monday - Friday</td>
-                        <td>08:30 AM</td>
-                        <td>06:00 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Saturday</td>
-                        <td>09:00 AM</td>
-                        <td>04:30 PM</td>
-                    </tr>
-                    <tr>
-                        <td>Sunday</td>
-                        <td colspan="2">Closed</td>
-                    </tr>
-                </table>
-            </section>
+            <main>
 
-            <!--contact details section-->
-            <section>
-                <h2>Contact us!</h2>
-                <p><strong>Address:</strong> 82 Pine Way, Petit Raffray, Rivière du Rempart, Mauritius, 42602</p>
-                <p><strong>Telephone:</strong> +230 111 1111</p>
-                <p><strong>Email:</strong> TheReadingCorner@gmail.com</p>
-            </section>
-        </main>
+                <h1 id="top-sellers">Our Top Sellers</h1>
 
-        <!--footer corner plus disclaimer-->
+                <!--code for carousel which includes preview images of books-->
+                <div class="carousel">
+                    <div class="group">
+                        <div class="card" id="davinci">
+                            <img src="images/the_da_vinci_code.jpg" alt="The Da Vinci Code">
+                            <h3>The Da Vinci Code</h3>
+                            <p>Author: Dan Brown</p>
+                            <p class="price">$9.99</p>
+                        </div>
+
+                        <div class="card" id="dune">
+                            <img src="images/dune.jpg" alt="Dune">
+                            <h3>Dune</h3>
+                            <p>Author: Frank Herbert</p>
+                            <p class="price">$12.19</p>
+                        </div>
+
+                        <div class="card" id="harrypotter">
+                            <img src="images/Harry_Potter_and_the_Deathly_Hallows.jpg" alt="Harry Potter and the Deathly Hallows">
+                            <h3>Harry Potter and the Deathly Hallows</h3>
+                            <p>Author: J.K. Rowling</p>
+                            <p class="price">$24.99</p>
+                        </div>
+
+                        <div class="card" id="hobbit">
+                            <img src="images/the_hobbit.jpg" alt="The Hobbit">
+                            <h3>The Hobbit</h3>
+                            <p>Author: J.R.R. Tolkien</p>
+                            <p class="price">$14.99</p>
+                        </div>
+
+                        <div class="card" id="1984">
+                            <img src="images/1984.jpg" alt="1984">
+                            <h3>1984</h3>
+                            <p>Author: George Orwell</p>
+                            <p class="price">$10.99</p>
+                        </div>
+
+                        <div class="card" id="pride">
+                            <img src="images/pride_and_prejudice.jpg" alt="Pride and Prejudice">
+                            <h3>Pride and Prejudice</h3>
+                            <p>Author: Jane Austen</p>
+                            <p class="price">$8.99</p>
+                        </div>
+
+                        <div class="card" id="boat">
+                            <img src="images/Three Men in a Boat.webp" alt="Three Men in a Boat">
+                            <h3>Three Men in a Boat</h3>
+                            <p>Author: Jerome K. Jerome</p>
+                            <p class="price">$9.49</p>
+                        </div>
+
+                        <div class="card" id="treasure">
+                            <img src="images/Treasure Island.jpg" alt="Treasure Island">
+                            <h3>Treasure Island</h3>
+                            <p>Author: Robert Louis Stevenson</p>
+                            <p class="price">$11.99</p>
+                        </div>
+
+                        <div class="card" id="gonegirl">
+                            <img src="images/Gone Girl.jpg" alt="Gone Girl">
+                            <h3>Gone Girl</h3>
+                            <p>Author: Gillian Flynn</p>
+                            <p class="price">$13.99</p>
+                        </div>
+
+                        <div class="card" id="sapiens">
+                            <img src="images/sapiens.jpg" alt="Sapiens">
+                            <h3>Sapiens</h3>
+                            <p>Author: Yuval Noah Harari</p>
+                            <p class="price">$18.99</p>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate group for continuous carousel loop -->
+                    <div class="group" aria-hidden="true">
+                        <div class="card">
+                            <img src="images/the_da_vinci_code.jpg" alt="The Da Vinci Code">
+                            <h3>The Da Vinci Code</h3>
+                            <p>Author: Dan Brown</p>
+                            <p class="price">$9.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/dune.jpg" alt="Dune">
+                            <h3>Dune</h3>
+                            <p>Author: Frank Herbert</p>
+                            <p class="price">$12.19</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/Harry_Potter_and_the_Deathly_Hallows.jpg" alt="Harry Potter and the Deathly Hallows">
+                            <h3>Harry Potter and the Deathly Hallows</h3>
+                            <p>Author: J.K. Rowling</p>
+                            <p class="price">$24.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/the_hobbit.jpg" alt="The Hobbit">
+                            <h3>The Hobbit</h3>
+                            <p>Author: J.R.R. Tolkien</p>
+                            <p class="price">$14.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/1984.jpg" alt="1984">
+                            <h3>1984</h3>
+                            <p>Author: George Orwell</p>
+                            <p class="price">$10.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/pride_and_prejudice.jpg" alt="Pride and Prejudice">
+                            <h3>Pride and Prejudice</h3>
+                            <p>Author: Jane Austen</p>
+                            <p class="price">$8.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/Three Men in a Boat.webp" alt="Three Men in a Boat">
+                            <h3>Three Men in a Boat</h3>
+                            <p>Author: Jerome K. Jerome</p>
+                            <p class="price">$9.49</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/Treasure Island.jpg" alt="Treasure Island">
+                            <h3>Treasure Island</h3>
+                            <p>Author: Robert Louis Stevenson</p>
+                            <p class="price">$11.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/Gone Girl.jpg" alt="Gone Girl">
+                            <h3>Gone Girl</h3>
+                            <p>Author: Gillian Flynn</p>
+                            <p class="price">$13.99</p>
+                        </div>
+
+                        <div class="card">
+                            <img src="images/sapiens.jpg" alt="Sapiens">
+                            <h3>Sapiens</h3>
+                            <p>Author: Yuval Noah Harari</p>
+                            <p class="price">$18.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!--code for genre section-->
+                 <h2>Our tailored genres</h2>
+                <section id="genres" class="genres-list">
+                    <h3>We offer a wide variety of literary genres for you to enjoy!</h3>
+                    <ul class="genres-list">
+                        <li>Fantasy</li>
+                        <li>Science Fiction</li>
+                        <li>Romance</li>
+                        <li>Comedy</li>
+                        <li>Adventure</li>
+                        <li>Thriller</li>
+                        <li>World History</li>
+                        <li>Geography</li>
+                        <li>Horror</li>
+                    </ul>
+                </section>
+
+                <!--code for opening bookstore hours section-->
+                <section id="opening-hours">
+                    <h2>Opening Hours</h2>
+                    <table class ="table">
+                        <tr>
+                            <th>Day</th>
+                            <th>Opening Hours</th>
+                            <th>Closing Hours</th>
+                        </tr>
+                        <tr>
+                            <td>Monday - Friday</td>
+                            <td>08:30 AM</td>
+                            <td>06:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>09:00 AM</td>
+                            <td>04:30 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td colspan="2">Closed</td>
+                        </tr>
+                    </table>
+                </section>
+
+                <!--code for our contact us section-->
+                <section id="contact">
+                    <h2>Contact us!</h2>
+                    <p><strong>Address:</strong> 82 Pine Way, Petit Raffray, Rivière du Rempart, Mauritius, 42602</p>
+                    <p><strong>Telephone:</strong> +230 111 1111</p>
+                    <p><strong>Email:</strong> TheReadingCorner@gmail.com</p>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- Footer -->
         <footer>
             <p>&copy; 2026 The Reading Corner. All rights reserved</p>
         </footer>

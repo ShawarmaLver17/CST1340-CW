@@ -1,24 +1,100 @@
-// carousel.js - builds every book carousel on the page
-// Each carousel has its own function. They all use buildCarousel() to make the HTML.
+// carousel.js - builds the Top Sellers carousel and the genre rows
+// Top Sellers moves on its own. Each genre is a row you scroll with arrows.
 
-// ===== Book data =====
+// ===== Book data: one array per section =====
+// To change a genre's books, edit its array.
+
+// Top Sellers (the search bar also searches this list)
 const books = [
-    { id: "davinci",     image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",              price: "$9.99" },
-    { id: "dune",        image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",          price: "$12.19" },
-    { id: "harrypotter", image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",           price: "$24.99" },
-    { id: "hobbit",      image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",         price: "$14.99" },
-    { id: "1984",        image: "books images/1984.jpg",                                 title: "1984",                                 author: "George Orwell",          price: "$10.99" },
-    { id: "pride",       image: "books images/pride_and_prejudice.jpg",                  title: "Pride and Prejudice",                  author: "Jane Austen",            price: "$8.99" },
-    { id: "boat",        image: "books images/Three Men in a Boat.webp",                 title: "Three Men in a Boat",                  author: "Jerome K. Jerome",       price: "$9.49" },
-    { id: "treasure",    image: "books images/Treasure Island.jpg",                      title: "Treasure Island",                      author: "Robert Louis Stevenson", price: "$11.99" },
-    { id: "gonegirl",    image: "books images/Gone Girl.jpg",                            title: "Gone Girl",                            author: "Gillian Flynn",          price: "$13.99" },
-    { id: "sapiens",     image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari",      price: "$18.99" }
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
 ];
 
-// ===== Shared helpers =====
+// Fantasy
+const fantasyBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
 
-// Makes the HTML for one book card.
+// Science Fiction
+const scienceFictionBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
 
+// Romance
+const romanceBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// Comedy
+const comedyBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// Adventure
+const adventureBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// Thriller
+const thrillerBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// World History
+const worldHistoryBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// Geography
+const geographyBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// Horror
+const horrorBooks = [
+    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
+    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
+    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
+    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+];
+
+// ===== Makes the HTML for one book card =====
 function createCardHTML(book) {
     return `
         <div class="card">
@@ -30,8 +106,7 @@ function createCardHTML(book) {
     `;
 }
 
-// Builds a full carousel (main group + duplicate group for the loop)
-// and puts it inside the element with the given id.
+// ===== Top Sellers: a carousel that moves on its own =====
 function buildCarousel(containerId, bookList) {
     let cardsHTML = "";
     bookList.forEach(book => {
@@ -46,48 +121,67 @@ function buildCarousel(containerId, bookList) {
     `;
 }
 
-// ===== One function per carousel =====
-// To give a genre its own books, change the list passed in, e.g.
-// buildCarousel("fantasy-carousel", [books[2], books[3]]);
+// ===== Genres: a row you scroll with arrow buttons =====
+function buildScrollRow(containerId, bookList) {
+    let cardsHTML = "";
+    bookList.forEach(book => {
+        cardsHTML += createCardHTML(book);
+    });
 
+    document.getElementById(containerId).innerHTML = `
+        <div class="scroll-row">
+            <button class="arrow" onclick="scrollRow(this, -1)">&#10094;</button>
+            <div class="scroll-track">${cardsHTML}</div>
+            <button class="arrow" onclick="scrollRow(this, 1)">&#10095;</button>
+        </div>
+    `;
+}
+
+// Runs when an arrow is clicked: -1 = left, 1 = right
+function scrollRow(button, direction) {
+    const track = button.parentElement.querySelector(".scroll-track");
+    track.scrollBy({ left: direction * 400, behavior: "smooth" });
+}
+
+// ===== One function per section =====
 function displayTopSellersCarousel() {
-    buildCarousel("top-sellers-container", books, { carouselId: "top-sellers-carousel", withIds: true });
+    buildCarousel("top-sellers-container", books);
 }
 
 function displayFantasyCarousel() {
-    buildCarousel("fantasy-carousel", books);
+    buildScrollRow("fantasy-carousel", fantasyBooks);
 }
 
 function displayScienceFictionCarousel() {
-    buildCarousel("science-fiction-carousel", books);
+    buildScrollRow("science-fiction-carousel", scienceFictionBooks);
 }
 
 function displayRomanceCarousel() {
-    buildCarousel("romance-carousel", books);
+    buildScrollRow("romance-carousel", romanceBooks);
 }
 
 function displayComedyCarousel() {
-    buildCarousel("comedy-carousel", books);
+    buildScrollRow("comedy-carousel", comedyBooks);
 }
 
 function displayAdventureCarousel() {
-    buildCarousel("adventure-carousel", books);
+    buildScrollRow("adventure-carousel", adventureBooks);
 }
 
 function displayThrillerCarousel() {
-    buildCarousel("thriller-carousel", books);
+    buildScrollRow("thriller-carousel", thrillerBooks);
 }
 
 function displayWorldHistoryCarousel() {
-    buildCarousel("world-history-carousel", books);
+    buildScrollRow("world-history-carousel", worldHistoryBooks);
 }
 
 function displayGeographyCarousel() {
-    buildCarousel("geography-carousel", books);
+    buildScrollRow("geography-carousel", geographyBooks);
 }
 
 function displayHorrorCarousel() {
-    buildCarousel("horror-carousel", books);
+    buildScrollRow("horror-carousel", horrorBooks);
 }
 
 // ===== Run them all once the page has loaded =====

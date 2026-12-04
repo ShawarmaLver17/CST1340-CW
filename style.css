@@ -1,3 +1,7 @@
+/* Makes the page slide smoothly when a link like #genre-fantasy is clicked */
+html {
+    scroll-behavior: smooth;
+}
 
 /* Styling of background and nav */
 body {
@@ -147,7 +151,7 @@ footer {
     background-color: #49382e;
     color: white;
     padding: 20px;
-    min-height: 153vh;
+    min-height: 620vh;
     box-sizing: border-box;
 }
 
@@ -213,14 +217,28 @@ footer {
     padding: 0;
 }
 
-/* Individual genres */
+/* Individual genres (each one is a button that jumps to its carousel) */
 .genres-list li {
+    text-align: center;
+}
+
+.genre-button {
+    display: block;
     background-color: #49382e;
     color: white;
     padding: 18px 10px;
     border-radius: 8px;
     font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
     transition: 0.3s;
+}
+
+.genre-button:hover,
+.genre-button:focus {
+    background-color: #79513b;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(73, 56, 46, 0.3);
 }
 
 /* Opening hours table */
@@ -235,4 +253,98 @@ th, td {
     border: 1px solid #d5b99a;
     padding: 15px;
     text-align: center;
+}
+
+/* ===== NEW: Genre carousels ===== */
+.genre-block {
+    margin-top: 35px;
+    scroll-margin-top: 20px; /* small gap above the genre title after sliding to it */
+}
+
+/* Alternate scroll direction: Top Sellers goes left, Fantasy goes right,
+   Science Fiction goes left, Romance goes right, and so on */
+.genre-block:nth-of-type(odd) .group {
+    animation-direction: reverse;
+}
+
+.genre-title {
+    color: #79513b;
+    font-size: 22px;
+    margin: 0 0 5px;
+}
+
+/* ===== NEW: Search bar ===== */
+.search-section {
+    margin-bottom: 25px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #3e3038;
+    background-color: #ffffff;
+    border: 2px solid #d5b99a;
+    border-radius: 8px;
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: #79513b;
+}
+
+.search-bar button {
+    padding: 12px 22px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #49382e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #79513b;
+}
+
+/* Results box (hidden until the user searches) */
+.search-results {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 2px solid #d5b99a;
+    border-radius: 8px;
+}
+
+.search-results.show {
+    display: block;
+}
+
+.search-message {
+    margin: 0 0 10px;
+    font-style: italic;
+}
+
+.search-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+/* Keeps the search label readable by screen readers but invisible on screen */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
 }

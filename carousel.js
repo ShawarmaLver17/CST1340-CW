@@ -1,10 +1,8 @@
-// carousel.js - builds the Top Sellers carousel and the genre rows
-// Top Sellers moves on its own. Each genre is a row you scroll with arrows.
+// carousel.js - builds the carousels and scrollwheels for the different genre rows
+// top sellers moves on its own, each genre is a row you scroll with arrows
 
-// ===== Book data: one array per section =====
-// To change a genre's books, edit its array.
-
-// Top Sellers (the search bar also searches this list)
+//each group of books of different genres are stored in their own respective arrays
+// top sellers (the search bar also searches this list)
 const books = [
     { image: "books images/the_da_vinci_code.jpg", title: "The Da Vinci Code", author: "Dan Brown", price: "$9.99" },
     { image: "books images/dune.jpg", title: "Dune", author: "Frank Herbert", price: "$12.19" },
@@ -13,7 +11,7 @@ const books = [
     { image: "books images/sapiens.jpg", title: "Sapiens", author: "Yuval Noah Harari", price: "$18.99" }
 ];
 
-// Fantasy
+// fantasy
 const fantasyBooks = [
     { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling", price: "$24.99" },
     { image: "books images/the_hobbit.jpg", title: "The Hobbit", author: "J.R.R. Tolkien", price: "$14.99" },
@@ -22,7 +20,7 @@ const fantasyBooks = [
     { image: "books images/the_lion_the_witch_and_the_wardrobe.jpg", title: "The Lion, the Witch and the Wardrobe", author: "C.S. Lewis", price: "$8.99" }
 ];
 
-// Science Fiction
+// science fiction
 const scienceFictionBooks = [
     { image: "books images/dune.jpg", title: "Dune", author: "Frank Herbert", price: "$12.19" },
     { image: "books images/1984.jpg", title: "1984", author: "George Orwell", price: "$10.99" },
@@ -31,7 +29,7 @@ const scienceFictionBooks = [
     { image: "books images/project_hail_mary.jpg", title: "Project Hail Mary", author: "Andy Weir", price: "$17.99" }
 ];
 
-// Romance
+// romance
 const romanceBooks = [
     { image: "books images/pride_and_prejudice.jpg", title: "Pride and Prejudice", author: "Jane Austen", price: "$8.99" },
     { image: "books images/jane_eyre.jpg", title: "Jane Eyre", author: "Charlotte Brontë", price: "$8.49" },
@@ -40,7 +38,7 @@ const romanceBooks = [
     { image: "books images/the_fault_in_our_stars.jpg", title: "The Fault in Our Stars", author: "John Green", price: "$10.99" }
 ];
 
-// Comedy
+// comedy
 const comedyBooks = [
     { image: "books images/Three Men in a Boat.webp", title: "Three Men in a Boat", author: "Jerome K. Jerome", price: "$9.49" },
     { image: "books images/the_hitchhikers_guide_to_the_galaxy.jpg", title: "The Hitchhiker's Guide to the Galaxy", author: "Douglas Adams", price: "$9.99" },
@@ -49,7 +47,7 @@ const comedyBooks = [
     { image: "books images/right_ho_jeeves.jpg", title: "Right Ho, Jeeves", author: "P.G. Wodehouse", price: "$8.99" }
 ];
 
-// Adventure
+// adventure
 const adventureBooks = [
     { image: "books images/Treasure Island.jpg", title: "Treasure Island", author: "Robert Louis Stevenson", price: "$11.99" },
     { image: "books images/the_hobbit.jpg", title: "The Hobbit", author: "J.R.R. Tolkien", price: "$14.99" },
@@ -58,7 +56,7 @@ const adventureBooks = [
     { image: "books images/robinson_crusoe.jpg", title: "Robinson Crusoe", author: "Daniel Defoe", price: "$7.49" }
 ];
 
-// Thriller
+// thriller
 const thrillerBooks = [
     { image: "books images/the_da_vinci_code.jpg", title: "The Da Vinci Code", author: "Dan Brown", price: "$9.99" },
     { image: "books images/Gone Girl.jpg", title: "Gone Girl", author: "Gillian Flynn", price: "$13.99" },
@@ -67,7 +65,7 @@ const thrillerBooks = [
     { image: "books images/the_girl_on_the_train.jpg", title: "The Girl on the Train", author: "Paula Hawkins", price: "$12.99" }
 ];
 
-// World History
+// world history
 const worldHistoryBooks = [
     { image: "books images/sapiens.jpg", title: "Sapiens", author: "Yuval Noah Harari", price: "$18.99" },
     { image: "books images/guns_germs_and_steel.jpg", title: "Guns, Germs, and Steel", author: "Jared Diamond", price: "$17.49" },
@@ -76,7 +74,7 @@ const worldHistoryBooks = [
     { image: "books images/the_guns_of_august.jpg", title: "The Guns of August", author: "Barbara W. Tuchman", price: "$15.99" }
 ];
 
-// Geography
+// geography
 const geographyBooks = [
     { image: "books images/prisoners_of_geography.jpg", title: "Prisoners of Geography", author: "Tim Marshall", price: "$15.99" },
     { image: "books images/the_power_of_geography.jpg", title: "The Power of Geography", author: "Tim Marshall", price: "$16.99" },
@@ -85,7 +83,7 @@ const geographyBooks = [
     { image: "books images/maphead.jpg", title: "Maphead", author: "Ken Jennings", price: "$13.99" }
 ];
 
-// Horror
+// horror
 const horrorBooks = [
     { image: "books images/dracula.jpg", title: "Dracula", author: "Bram Stoker", price: "$7.99" },
     { image: "books images/frankenstein.jpg", title: "Frankenstein", author: "Mary Shelley", price: "$7.49" },
@@ -94,25 +92,28 @@ const horrorBooks = [
     { image: "books images/the_haunting_of_hill_house.jpg", title: "The Haunting of Hill House", author: "Shirley Jackson", price: "$12.49" }
 ];
 
-// ===== Makes the HTML for one book card =====
+//makes the HTML for one book card by changing pre set parameters using arrays
+// ${} is used to show that the values within the {} are placeholders
 function createCardHTML(book) {
     return `
-        <div class="card">
+        <div class="card"> 
             <img src="${book.image}" alt="${book.title}">
             <h3>${book.title}</h3>
             <p>Author: ${book.author}</p>
             <p class="price">${book.price}</p>
-        </div>
+        </div> 
     `;
 }
 
-// ===== Top Sellers: a carousel that moves on its own =====
+//top sellers are displayed as a carousel that moves on its own 
 function buildCarousel(containerId, bookList) {
+    //this first part stores a list of cards in the variable cardsHTML using the count until all the books are used
+    //for the repective genre specifies by the containerId parameter
     let cardsHTML = "";
     bookList.forEach(book => {
         cardsHTML += createCardHTML(book);
     });
-
+    //setting up the first 5 cards of the carousel and another 5 as duplicates to ensure smooth loop
     document.getElementById(containerId).innerHTML = `
         <div class="carousel">
             <div class="group">${cardsHTML}</div>
@@ -121,8 +122,9 @@ function buildCarousel(containerId, bookList) {
     `;
 }
 
-// ===== Genres: a row you scroll with arrow buttons =====
+// all other genres are displayed as a row you scroll with arrow buttons
 function buildScrollRow(containerId, bookList) {
+    //creating card
     let cardsHTML = "";
     bookList.forEach(book => {
         cardsHTML += createCardHTML(book);
@@ -130,20 +132,21 @@ function buildScrollRow(containerId, bookList) {
 
     document.getElementById(containerId).innerHTML = `
         <div class="scroll-row">
-            <button class="arrow" onclick="scrollRow(this, -1)">&#10094;</button>
+            <button class="arrow" onclick="scrollRow(this, -1)">&#10094;</button> 
             <div class="scroll-track">${cardsHTML}</div>
             <button class="arrow" onclick="scrollRow(this, 1)">&#10095;</button>
         </div>
+        //#10094 and #10095 are the codes to make arrow symbols in different directions
     `;
 }
 
-// Runs when an arrow is clicked: -1 = left, 1 = right
+// runs when an arrow is clicked: -1 = left, 1 = right
 function scrollRow(button, direction) {
     const track = button.parentElement.querySelector(".scroll-track");
     track.scrollBy({ left: direction * 400, behavior: "smooth" });
 }
 
-// ===== One function per section =====
+// one function per section
 function displayTopSellersCarousel() {
     buildCarousel("top-sellers-container", books);
 }
@@ -184,7 +187,7 @@ function displayHorrorCarousel() {
     buildScrollRow("horror-carousel", horrorBooks);
 }
 
-// ===== Run them all once the page has loaded =====
+// run them all once the page has loaded
 document.addEventListener("DOMContentLoaded", function () {
     displayTopSellersCarousel();
     displayFantasyCarousel();

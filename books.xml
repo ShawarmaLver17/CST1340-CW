@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!--declaring what version of xml and encoding is being used-->
+<?xml version="1.0" encoding="UTF-8"?> <!--declaring what version of xml and encoding is being used-->
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<!DOCTYPE bookstore SYSTEM "books.dtd">
 
 <!--main root element used-->
 <bookstore>
@@ -32,7 +32,7 @@
         <ISBN>9780747591078</ISBN>
     </book>
 
-        <!--Fourth book details-->
+    <!--Fourth book details-->
     <book>
         <title>The Hobbit</title>
         <author>J.R.R. Tolkien</author>
@@ -138,6 +138,294 @@
         <genre>Adventure</genre>
         <price>$14.49</price>
         <ISBN>9780345538987</ISBN>
+    </book>
+
+    <!--Sixteenth book details-->
+    <book>
+        <title>A Game of Thrones</title>
+        <author>George R.R. Martin</author>
+        <genre>Fantasy</genre>
+        <price>$16.99</price>
+        <ISBN>9780553593716</ISBN>
+    </book>
+
+    <!--Seventeenth book details-->
+    <book>
+        <title>The Name of the Wind</title>
+        <author>Patrick Rothfuss</author>
+        <genre>Fantasy</genre>
+        <price>$15.49</price>
+        <ISBN>9780756404741</ISBN>
+    </book>
+
+    <!--Eighteenth book details-->
+    <book>
+        <title>The Lion, the Witch and the Wardrobe</title>
+        <author>C.S. Lewis</author>
+        <genre>Fantasy</genre>
+        <price>$8.99</price>
+        <ISBN>9780064404990</ISBN>
+    </book>
+
+    <!--Nineteenth book details-->
+    <book>
+        <title>Brave New World</title>
+        <author>Aldous Huxley</author>
+        <genre>Science Fiction</genre>
+        <price>$10.49</price>
+        <ISBN>9780060850524</ISBN>
+    </book>
+
+    <!--Twentieth book details-->
+    <book>
+        <title>Ender's Game</title>
+        <author>Orson Scott Card</author>
+        <genre>Science Fiction</genre>
+        <price>$11.99</price>
+        <ISBN>9780812550702</ISBN>
+    </book>
+
+    <!--Twenty-first book details-->
+    <book>
+        <title>Project Hail Mary</title>
+        <author>Andy Weir</author>
+        <genre>Science Fiction</genre>
+        <price>$17.99</price>
+        <ISBN>9780593135204</ISBN>
+    </book>
+
+    <!--Twenty-second book details-->
+    <book>
+        <title>Jane Eyre</title>
+        <author>Charlotte Brontë</author>
+        <genre>Romance</genre>
+        <price>$8.49</price>
+        <ISBN>9780141441146</ISBN>
+    </book>
+
+    <!--Twenty-third book details-->
+    <book>
+        <title>The Notebook</title>
+        <author>Nicholas Sparks</author>
+        <genre>Romance</genre>
+        <price>$11.49</price>
+        <ISBN>9780446605236</ISBN>
+    </book>
+
+    <!--Twenty-fourth book details-->
+    <book>
+        <title>Me Before You</title>
+        <author>Jojo Moyes</author>
+        <genre>Romance</genre>
+        <price>$12.99</price>
+        <ISBN>9780143124542</ISBN>
+    </book>
+
+    <!--Twenty-fifth book details-->
+    <book>
+        <title>The Fault in Our Stars</title>
+        <author>John Green</author>
+        <genre>Romance</genre>
+        <price>$10.99</price>
+        <ISBN>9780142424179</ISBN>
+    </book>
+
+    <!--Twenty-sixth book details-->
+    <book>
+        <title>The Hitchhiker's Guide to the Galaxy</title>
+        <author>Douglas Adams</author>
+        <genre>Comedy</genre>
+        <price>$9.99</price>
+        <ISBN>9780345391803</ISBN>
+    </book>
+
+    <!--Twenty-seventh book details-->
+    <book>
+        <title>Good Omens</title>
+        <author>Terry Pratchett &amp; Neil Gaiman</author>
+        <genre>Comedy</genre>
+        <price>$12.49</price>
+        <ISBN>9780060853983</ISBN>
+    </book>
+
+    <!--Twenty-eighth book details-->
+    <book>
+        <title>Catch-22</title>
+        <author>Joseph Heller</author>
+        <genre>Comedy</genre>
+        <price>$11.99</price>
+        <ISBN>9781451626650</ISBN>
+    </book>
+
+    <!--Twenty-ninth book details-->
+    <book>
+        <title>Right Ho, Jeeves</title>
+        <author>P.G. Wodehouse</author>
+        <genre>Comedy</genre>
+        <price>$8.99</price>
+        <ISBN>9780099513742</ISBN>
+    </book>
+
+    <!--Thirtieth book details-->
+    <book>
+        <title>Life of Pi</title>
+        <author>Yann Martel</author>
+        <genre>Adventure</genre>
+        <price>$12.99</price>
+        <ISBN>9780156027328</ISBN>
+    </book>
+
+    <!--Thirty-first book details-->
+    <book>
+        <title>Around the World in Eighty Days</title>
+        <author>Jules Verne</author>
+        <genre>Adventure</genre>
+        <price>$7.99</price>
+        <ISBN>9780140449068</ISBN>
+    </book>
+
+    <!--Thirty-second book details-->
+    <book>
+        <title>Robinson Crusoe</title>
+        <author>Daniel Defoe</author>
+        <genre>Adventure</genre>
+        <price>$7.49</price>
+        <ISBN>9780141439822</ISBN>
+    </book>
+
+    <!--Thirty-third book details-->
+    <book>
+        <title>The Girl with the Dragon Tattoo</title>
+        <author>Stieg Larsson</author>
+        <genre>Thriller</genre>
+        <price>$13.49</price>
+        <ISBN>9780307454546</ISBN>
+    </book>
+
+    <!--Thirty-fourth book details-->
+    <book>
+        <title>The Silent Patient</title>
+        <author>Alex Michaelides</author>
+        <genre>Thriller</genre>
+        <price>$14.99</price>
+        <ISBN>9781250301697</ISBN>
+    </book>
+
+    <!--Thirty-fifth book details-->
+    <book>
+        <title>The Girl on the Train</title>
+        <author>Paula Hawkins</author>
+        <genre>Thriller</genre>
+        <price>$12.99</price>
+        <ISBN>9781594634024</ISBN>
+    </book>
+
+    <!--Thirty-sixth book details-->
+    <book>
+        <title>Guns, Germs, and Steel</title>
+        <author>Jared Diamond</author>
+        <genre>World History</genre>
+        <price>$17.49</price>
+        <ISBN>9780393317558</ISBN>
+    </book>
+
+    <!--Thirty-seventh book details-->
+    <book>
+        <title>The Silk Roads</title>
+        <author>Peter Frankopan</author>
+        <genre>World History</genre>
+        <price>$18.49</price>
+        <ISBN>9781101912379</ISBN>
+    </book>
+
+    <!--Thirty-eighth book details-->
+    <book>
+        <title>SPQR</title>
+        <author>Mary Beard</author>
+        <genre>World History</genre>
+        <price>$16.99</price>
+        <ISBN>9781631492228</ISBN>
+    </book>
+
+    <!--Thirty-ninth book details-->
+    <book>
+        <title>The Guns of August</title>
+        <author>Barbara W. Tuchman</author>
+        <genre>World History</genre>
+        <price>$15.99</price>
+        <ISBN>9780345476098</ISBN>
+    </book>
+
+    <!--Fortieth book details-->
+    <book>
+        <title>The Power of Geography</title>
+        <author>Tim Marshall</author>
+        <genre>Geography</genre>
+        <price>$16.99</price>
+        <ISBN>9781783966028</ISBN>
+    </book>
+
+    <!--Forty-first book details-->
+    <book>
+        <title>The Revenge of Geography</title>
+        <author>Robert D. Kaplan</author>
+        <genre>Geography</genre>
+        <price>$17.49</price>
+        <ISBN>9780812982220</ISBN>
+    </book>
+
+    <!--Forty-second book details-->
+    <book>
+        <title>Atlas of Remote Islands</title>
+        <author>Judith Schalansky</author>
+        <genre>Geography</genre>
+        <price>$19.99</price>
+        <ISBN>9780143118206</ISBN>
+    </book>
+
+    <!--Forty-third book details-->
+    <book>
+        <title>Maphead</title>
+        <author>Ken Jennings</author>
+        <genre>Geography</genre>
+        <price>$13.99</price>
+        <ISBN>9781439167182</ISBN>
+    </book>
+
+    <!--Forty-fourth book details-->
+    <book>
+        <title>Frankenstein</title>
+        <author>Mary Shelley</author>
+        <genre>Horror</genre>
+        <price>$7.49</price>
+        <ISBN>9780141439471</ISBN>
+    </book>
+
+    <!--Forty-fifth book details-->
+    <book>
+        <title>The Shining</title>
+        <author>Stephen King</author>
+        <genre>Horror</genre>
+        <price>$14.99</price>
+        <ISBN>9780307743657</ISBN>
+    </book>
+
+    <!--Forty-sixth book details-->
+    <book>
+        <title>It</title>
+        <author>Stephen King</author>
+        <genre>Horror</genre>
+        <price>$17.99</price>
+        <ISBN>9781501142970</ISBN>
+    </book>
+
+    <!--Forty-seventh book details-->
+    <book>
+        <title>The Haunting of Hill House</title>
+        <author>Shirley Jackson</author>
+        <genre>Horror</genre>
+        <price>$12.49</price>
+        <ISBN>9780143039983</ISBN>
     </book>
 
 <!--close main root element-->

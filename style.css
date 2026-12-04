@@ -261,10 +261,42 @@ th, td {
     scroll-margin-top: 20px; /* small gap above the genre title after sliding to it */
 }
 
-/* Alternate scroll direction: Top Sellers goes left, Fantasy goes right,
-   Science Fiction goes left, Romance goes right, and so on */
-.genre-block:nth-of-type(odd) .group {
-    animation-direction: reverse;
+/* Genre rows: arrow, cards, arrow side by side */
+.scroll-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* The cards: scroll sideways, no visible scrollbar */
+.scroll-track {
+    flex: 1;
+    display: flex;
+    gap: 1em;
+    padding: 1em 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.scroll-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Round arrow buttons */
+.arrow {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #49382e;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.arrow:hover {
+    background-color: #79513b;
 }
 
 .genre-title {

@@ -1,15 +1,18 @@
 // search.js - searches every book array from carousel.js by title or author
-// (carousel.js must be loaded before this file)
 
-const input = document.getElementById("search-input");
-const results = document.getElementById("search-results");
+
+const input = document.getElementById("search-input"); //finds the search box to update it accordingly on the page
+const results = document.getElementById("search-results"); //finds the results box to update it accordingly on the page
 
 // All the books on the page in one array
+//this allows the search to filter through every single book in all arrays
 const allBooks = books.concat(
     fantasyBooks, scienceFictionBooks, romanceBooks, comedyBooks, adventureBooks,
     thrillerBooks, worldHistoryBooks, geographyBooks, horrorBooks
 );
 
+//converting data input in the search bar to lowercase and removing any empty space before search
+//this removes any case sensitive issues
 function search() {
     const query = input.value.trim().toLowerCase();
 
@@ -17,12 +20,12 @@ function search() {
     let cardsHTML = "";
     let shownTitles = [];   // remembers which books are already shown, so none appear twice
     allBooks.forEach(book => {
-        if (shownTitles.length === 5) return;           // already 5 results: stop adding more
-        if (shownTitles.includes(book.title)) return;   // already shown: skip it
+        if (shownTitles.length === 5) return;           // already 5 results so stop adding more
+        if (shownTitles.includes(book.title)) return;   // already shown so skip it, this avoids duplicated recommendations
 
-        if (book.title.toLowerCase().includes(query) || book.author.toLowerCase().includes(query)) {
-            cardsHTML += createCardHTML(book);
-            shownTitles.push(book.title);
+        if (book.title.toLowerCase().includes(query) || book.author.toLowerCase().includes(query)) { //checking whether the input text matches any book title OR author
+            cardsHTML += createCardHTML(book); // creating the card(s) shown in the result box
+            shownTitles.push(book.title);// adding this title to the list, so it counts towards the 5 and isn't shown twice
         }
     });
 

@@ -1,4 +1,7 @@
-
+/* Makes the page slide smoothly when a link like #genre-fantasy is clicked */
+html {
+    scroll-behavior: smooth;
+}
 /* Styling of background and nav */
 body {
     background-color: #f8f4ec;

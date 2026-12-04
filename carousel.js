@@ -6,92 +6,92 @@
 
 // Top Sellers (the search bar also searches this list)
 const books = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/the_da_vinci_code.jpg", title: "The Da Vinci Code", author: "Dan Brown", price: "$9.99" },
+    { image: "books images/dune.jpg", title: "Dune", author: "Frank Herbert", price: "$12.19" },
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling", price: "$24.99" },
+    { image: "books images/the_hobbit.jpg", title: "The Hobbit", author: "J.R.R. Tolkien", price: "$14.99" },
+    { image: "books images/sapiens.jpg", title: "Sapiens", author: "Yuval Noah Harari", price: "$18.99" }
 ];
 
 // Fantasy
 const fantasyBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling", price: "$24.99" },
+    { image: "books images/the_hobbit.jpg", title: "The Hobbit", author: "J.R.R. Tolkien", price: "$14.99" },
+    { image: "books images/a_game_of_thrones.jpg", title: "A Game of Thrones", author: "George R.R. Martin", price: "$16.99" },
+    { image: "books images/the_name_of_the_wind.jpg", title: "The Name of the Wind", author: "Patrick Rothfuss", price: "$15.49" },
+    { image: "books images/the_lion_the_witch_and_the_wardrobe.jpg", title: "The Lion, the Witch and the Wardrobe", author: "C.S. Lewis", price: "$8.99" }
 ];
 
 // Science Fiction
 const scienceFictionBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/dune.jpg", title: "Dune", author: "Frank Herbert", price: "$12.19" },
+    { image: "books images/1984.jpg", title: "1984", author: "George Orwell", price: "$10.99" },
+    { image: "books images/brave_new_world.jpg", title: "Brave New World", author: "Aldous Huxley", price: "$10.49" },
+    { image: "books images/enders_game.jpg", title: "Ender's Game", author: "Orson Scott Card", price: "$11.99" },
+    { image: "books images/project_hail_mary.jpg", title: "Project Hail Mary", author: "Andy Weir", price: "$17.99" }
 ];
 
 // Romance
 const romanceBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/pride_and_prejudice.jpg", title: "Pride and Prejudice", author: "Jane Austen", price: "$8.99" },
+    { image: "books images/jane_eyre.jpg", title: "Jane Eyre", author: "Charlotte Brontë", price: "$8.49" },
+    { image: "books images/the_notebook.jpg", title: "The Notebook", author: "Nicholas Sparks", price: "$11.49" },
+    { image: "books images/me_before_you.jpg", title: "Me Before You", author: "Jojo Moyes", price: "$12.99" },
+    { image: "books images/the_fault_in_our_stars.jpg", title: "The Fault in Our Stars", author: "John Green", price: "$10.99" }
 ];
 
 // Comedy
 const comedyBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/Three Men in a Boat.webp", title: "Three Men in a Boat", author: "Jerome K. Jerome", price: "$9.49" },
+    { image: "books images/the_hitchhikers_guide_to_the_galaxy.jpg", title: "The Hitchhiker's Guide to the Galaxy", author: "Douglas Adams", price: "$9.99" },
+    { image: "books images/good_omens.jpg", title: "Good Omens", author: "Terry Pratchett & Neil Gaiman", price: "$12.49" },
+    { image: "books images/catch_22.jpg", title: "Catch-22", author: "Joseph Heller", price: "$11.99" },
+    { image: "books images/right_ho_jeeves.jpg", title: "Right Ho, Jeeves", author: "P.G. Wodehouse", price: "$8.99" }
 ];
 
 // Adventure
 const adventureBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/Treasure Island.jpg", title: "Treasure Island", author: "Robert Louis Stevenson", price: "$11.99" },
+    { image: "books images/the_hobbit.jpg", title: "The Hobbit", author: "J.R.R. Tolkien", price: "$14.99" },
+    { image: "books images/life_of_pi.jpg", title: "Life of Pi", author: "Yann Martel", price: "$12.99" },
+    { image: "books images/around_the_world_in_eighty_days.jpg", title: "Around the World in Eighty Days", author: "Jules Verne", price: "$7.99" },
+    { image: "books images/robinson_crusoe.jpg", title: "Robinson Crusoe", author: "Daniel Defoe", price: "$7.49" }
 ];
 
 // Thriller
 const thrillerBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/the_da_vinci_code.jpg", title: "The Da Vinci Code", author: "Dan Brown", price: "$9.99" },
+    { image: "books images/Gone Girl.jpg", title: "Gone Girl", author: "Gillian Flynn", price: "$13.99" },
+    { image: "books images/the_girl_with_the_dragon_tattoo.jpg", title: "The Girl with the Dragon Tattoo", author: "Stieg Larsson", price: "$13.49" },
+    { image: "books images/the_silent_patient.jpg", title: "The Silent Patient", author: "Alex Michaelides", price: "$14.99" },
+    { image: "books images/the_girl_on_the_train.jpg", title: "The Girl on the Train", author: "Paula Hawkins", price: "$12.99" }
 ];
 
 // World History
 const worldHistoryBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/sapiens.jpg", title: "Sapiens", author: "Yuval Noah Harari", price: "$18.99" },
+    { image: "books images/guns_germs_and_steel.jpg", title: "Guns, Germs, and Steel", author: "Jared Diamond", price: "$17.49" },
+    { image: "books images/the_silk_roads.jpg", title: "The Silk Roads", author: "Peter Frankopan", price: "$18.49" },
+    { image: "books images/spqr.jpg", title: "SPQR", author: "Mary Beard", price: "$16.99" },
+    { image: "books images/the_guns_of_august.jpg", title: "The Guns of August", author: "Barbara W. Tuchman", price: "$15.99" }
 ];
 
 // Geography
 const geographyBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/prisoners_of_geography.jpg", title: "Prisoners of Geography", author: "Tim Marshall", price: "$15.99" },
+    { image: "books images/the_power_of_geography.jpg", title: "The Power of Geography", author: "Tim Marshall", price: "$16.99" },
+    { image: "books images/the_revenge_of_geography.jpg", title: "The Revenge of Geography", author: "Robert D. Kaplan", price: "$17.49" },
+    { image: "books images/atlas_of_remote_islands.jpg", title: "Atlas of Remote Islands", author: "Judith Schalansky", price: "$19.99" },
+    { image: "books images/maphead.jpg", title: "Maphead", author: "Ken Jennings", price: "$13.99" }
 ];
 
 // Horror
 const horrorBooks = [
-    { image: "books images/the_da_vinci_code.jpg",                    title: "The Da Vinci Code",                    author: "Dan Brown",         price: "$9.99" },
-    { image: "books images/dune.jpg",                                 title: "Dune",                                 author: "Frank Herbert",     price: "$12.19" },
-    { image: "books images/Harry_Potter_and_the_Deathly_Hallows.jpg", title: "Harry Potter and the Deathly Hallows", author: "J.K. Rowling",      price: "$24.99" },
-    { image: "books images/the_hobbit.jpg",                           title: "The Hobbit",                           author: "J.R.R. Tolkien",    price: "$14.99" },
-    { image: "books images/sapiens.jpg",                              title: "Sapiens",                              author: "Yuval Noah Harari", price: "$18.99" }
+    { image: "books images/dracula.jpg", title: "Dracula", author: "Bram Stoker", price: "$7.99" },
+    { image: "books images/frankenstein.jpg", title: "Frankenstein", author: "Mary Shelley", price: "$7.49" },
+    { image: "books images/the_shining.jpg", title: "The Shining", author: "Stephen King", price: "$14.99" },
+    { image: "books images/it.jpg", title: "It", author: "Stephen King", price: "$17.99" },
+    { image: "books images/the_haunting_of_hill_house.jpg", title: "The Haunting of Hill House", author: "Shirley Jackson", price: "$12.49" }
 ];
 
 // ===== Makes the HTML for one book card =====

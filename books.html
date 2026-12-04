@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
     <head>
@@ -6,6 +5,8 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The Reading Corner</title>
         <link rel="stylesheet" href="style.css">
+        <script src="carousel.js" defer></script>
+        <script src="search.js" defer></script>
     </head>
     <body>
         <header>
@@ -42,171 +43,92 @@
 
             <main>
 
+                <!-- Search bar -->
+                <section class="search-section">
+                    <form id="search-form" class="search-bar" role="search">
+                        <label for="search-input" class="visually-hidden">Search books</label>
+                        <input type="search" id="search-input" placeholder="Search by title or author..." autocomplete="off">
+                        <button type="submit">Search</button>
+                    </form>
+                    <div id="search-results" class="search-results" aria-live="polite"></div>
+                </section>
+
                 <h1 id="top-sellers">Our Top Sellers</h1>
 
                 <!-- Pictures of books in a carousel -->
-                <div class="carousel">
-                    <div class="group">
-                        <div class="card" id="davinci">
-                            <img src="books images/the_da_vinci_code.jpg" alt="The Da Vinci Code">
-                            <h3>The Da Vinci Code</h3>
-                            <p>Author: Dan Brown</p>
-                            <p class="price">$9.99</p>
-                        </div>
-
-                        <div class="card" id="dune">
-                            <img src="books images/dune.jpg" alt="Dune">
-                            <h3>Dune</h3>
-                            <p>Author: Frank Herbert</p>
-                            <p class="price">$12.19</p>
-                        </div>
-
-                        <div class="card" id="harrypotter">
-                            <img src="books images/Harry_Potter_and_the_Deathly_Hallows.jpg" alt="Harry Potter and the Deathly Hallows">
-                            <h3>Harry Potter and the Deathly Hallows</h3>
-                            <p>Author: J.K. Rowling</p>
-                            <p class="price">$24.99</p>
-                        </div>
-
-                        <div class="card" id="hobbit">
-                            <img src="books images/the_hobbit.jpg" alt="The Hobbit">
-                            <h3>The Hobbit</h3>
-                            <p>Author: J.R.R. Tolkien</p>
-                            <p class="price">$14.99</p>
-                        </div>
-
-                        <div class="card" id="1984">
-                            <img src="books images/1984.jpg" alt="1984">
-                            <h3>1984</h3>
-                            <p>Author: George Orwell</p>
-                            <p class="price">$10.99</p>
-                        </div>
-
-                        <div class="card" id="pride">
-                            <img src="books images/pride_and_prejudice.jpg" alt="Pride and Prejudice">
-                            <h3>Pride and Prejudice</h3>
-                            <p>Author: Jane Austen</p>
-                            <p class="price">$8.99</p>
-                        </div>
-
-                        <div class="card" id="boat">
-                            <img src="books images/Three Men in a Boat.webp" alt="Three Men in a Boat">
-                            <h3>Three Men in a Boat</h3>
-                            <p>Author: Jerome K. Jerome</p>
-                            <p class="price">$9.49</p>
-                        </div>
-
-                        <div class="card" id="treasure">
-                            <img src="books images/Treasure Island.jpg" alt="Treasure Island">
-                            <h3>Treasure Island</h3>
-                            <p>Author: Robert Louis Stevenson</p>
-                            <p class="price">$11.99</p>
-                        </div>
-
-                        <div class="card" id="gonegirl">
-                            <img src="books images/Gone Girl.jpg" alt="Gone Girl">
-                            <h3>Gone Girl</h3>
-                            <p>Author: Gillian Flynn</p>
-                            <p class="price">$13.99</p>
-                        </div>
-
-                        <div class="card" id="sapiens">
-                            <img src="books images/sapiens.jpg" alt="Sapiens">
-                            <h3>Sapiens</h3>
-                            <p>Author: Yuval Noah Harari</p>
-                            <p class="price">$18.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Duplicate group for continuous carousel loop -->
-                    <div class="group" aria-hidden="true">
-                        <div class="card">
-                            <img src="books images/the_da_vinci_code.jpg" alt="The Da Vinci Code">
-                            <h3>The Da Vinci Code</h3>
-                            <p>Author: Dan Brown</p>
-                            <p class="price">$9.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/dune.jpg" alt="Dune">
-                            <h3>Dune</h3>
-                            <p>Author: Frank Herbert</p>
-                            <p class="price">$12.19</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/Harry_Potter_and_the_Deathly_Hallows.jpg" alt="Harry Potter and the Deathly Hallows">
-                            <h3>Harry Potter and the Deathly Hallows</h3>
-                            <p>Author: J.K. Rowling</p>
-                            <p class="price">$24.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/the_hobbit.jpg" alt="The Hobbit">
-                            <h3>The Hobbit</h3>
-                            <p>Author: J.R.R. Tolkien</p>
-                            <p class="price">$14.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/1984.jpg" alt="1984">
-                            <h3>1984</h3>
-                            <p>Author: George Orwell</p>
-                            <p class="price">$10.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/pride_and_prejudice.jpg" alt="Pride and Prejudice">
-                            <h3>Pride and Prejudice</h3>
-                            <p>Author: Jane Austen</p>
-                            <p class="price">$8.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/Three Men in a Boat.webp" alt="Three Men in a Boat">
-                            <h3>Three Men in a Boat</h3>
-                            <p>Author: Jerome K. Jerome</p>
-                            <p class="price">$9.49</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/Treasure Island.jpg" alt="Treasure Island">
-                            <h3>Treasure Island</h3>
-                            <p>Author: Robert Louis Stevenson</p>
-                            <p class="price">$11.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/Gone Girl.jpg" alt="Gone Girl">
-                            <h3>Gone Girl</h3>
-                            <p>Author: Gillian Flynn</p>
-                            <p class="price">$13.99</p>
-                        </div>
-
-                        <div class="card">
-                            <img src="books images/sapiens.jpg" alt="Sapiens">
-                            <h3>Sapiens</h3>
-                            <p>Author: Yuval Noah Harari</p>
-                            <p class="price">$18.99</p>
-                        </div>
-                    </div>
-                </div>
+                <!-- Built by displayTopSellersCarousel() in carousel.js -->
+                <div id="top-sellers-container"></div>
 
                 <!-- Genre section -->
-                 <h2>Our tailored genres</h2>
-                <section id="genres" class="genres-list">
+                <h2>Our tailored genres</h2>
+                <section id="genres">
                     <h3>We offer a wide variety of literary genres for you to enjoy!</h3>
+                    <p>Click a genre to jump to its books.</p>
                     <ul class="genres-list">
-                        <li>Fantasy</li>
-                        <li>Science Fiction</li>
-                        <li>Romance</li>
-                        <li>Comedy</li>
-                        <li>Adventure</li>
-                        <li>Thriller</li>
-                        <li>World History</li>
-                        <li>Geography</li>
-                        <li>Horror</li>
+                        <li><a href="#genre-fantasy" class="genre-button">Fantasy</a></li>
+                        <li><a href="#genre-science-fiction" class="genre-button">Science Fiction</a></li>
+                        <li><a href="#genre-romance" class="genre-button">Romance</a></li>
+                        <li><a href="#genre-comedy" class="genre-button">Comedy</a></li>
+                        <li><a href="#genre-adventure" class="genre-button">Adventure</a></li>
+                        <li><a href="#genre-thriller" class="genre-button">Thriller</a></li>
+                        <li><a href="#genre-world-history" class="genre-button">World History</a></li>
+                        <li><a href="#genre-geography" class="genre-button">Geography</a></li>
+                        <li><a href="#genre-horror" class="genre-button">Horror</a></li>
                     </ul>
+
+                    <!-- Fantasy carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-fantasy">
+                        <h3 class="genre-title">Fantasy</h3>
+                        <div id="fantasy-carousel"></div>
+                    </div>
+
+                    <!-- Science Fiction carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-science-fiction">
+                        <h3 class="genre-title">Science Fiction</h3>
+                        <div id="science-fiction-carousel"></div>
+                    </div>
+
+                    <!-- Romance carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-romance">
+                        <h3 class="genre-title">Romance</h3>
+                        <div id="romance-carousel"></div>
+                    </div>
+
+                    <!-- Comedy carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-comedy">
+                        <h3 class="genre-title">Comedy</h3>
+                        <div id="comedy-carousel"></div>
+                    </div>
+
+                    <!-- Adventure carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-adventure">
+                        <h3 class="genre-title">Adventure</h3>
+                        <div id="adventure-carousel"></div>
+                    </div>
+
+                    <!-- Thriller carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-thriller">
+                        <h3 class="genre-title">Thriller</h3>
+                        <div id="thriller-carousel"></div>
+                    </div>
+
+                    <!-- World History carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-world-history">
+                        <h3 class="genre-title">World History</h3>
+                        <div id="world-history-carousel"></div>
+                    </div>
+
+                    <!-- Geography carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-geography">
+                        <h3 class="genre-title">Geography</h3>
+                        <div id="geography-carousel"></div>
+                    </div>
+
+                    <!-- Horror carousel (built by carousel.js) -->
+                    <div class="genre-block" id="genre-horror">
+                        <h3 class="genre-title">Horror</h3>
+                        <div id="horror-carousel"></div>
+                    </div>
                 </section>
 
                 <!-- Opening hours section -->

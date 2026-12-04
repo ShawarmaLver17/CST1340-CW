@@ -1,10 +1,14 @@
 <!doctype html>
 <html lang="en">
     <head>
+        <!--meta data setup-->
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The Reading Corner</title>
-        <link rel="stylesheet" href="style.css">
+        <!--link to css file for background styling-->
+        <link rel="stylesheet" href="background.css">
+        <!--link to css file for search bar styling-->
+        <link rel="stylesheet" href="sidebar.css">
     </head>
     <body>
         <header>
@@ -13,10 +17,13 @@
         </header>
 
         <nav>
-            <a href="index.html">Our Products</a>
+            <!--back to home link-->
+            <a href="index.html">Home</a>
+            <!--head to xml page link-->
             <a href="books.xml">Our Collection of Books</a>
         </nav>
-
+        
+        <!--use a class here so we can style sidebar with css-->
         <div class="container">
 
             <!--code for sidebar options-->
@@ -40,6 +47,16 @@
             </aside>
 
             <main>
+
+                <!--code for a search bar-->
+                <section class="search-bar">
+                    <form id="search-form" class="search-bar" role="search">
+                        <label for="search-input" class="visually-hidden">Search books</label>
+                        <input id="search-input" type="search" placeholder="Search by title or author..." autocomplete="off">
+                        <button type="submit">Search</button>
+                    </form>
+                    <div id="search-results" class="search-results" aria-live="polite"></div>
+                </section>
 
                 <h1 id="top-sellers">Our Top Sellers</h1>
 
@@ -208,7 +225,7 @@
                     </ul>
                 </section>
 
-                <!--code for opening bookstore hours section-->
+                <!--code for opening bookstore hours table-->
                 <section id="opening-hours">
                     <h2>Opening Hours</h2>
                     <table class ="table">
@@ -245,7 +262,7 @@
             </main>
         </div>
 
-        <!-- Footer -->
+        <!-- Footer notes-->
         <footer>
             <p>&copy; 2026 The Reading Corner. All rights reserved</p>
         </footer>

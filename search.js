@@ -1,49 +1,32 @@
-// search.js - search bar for The Reading Corner
-// Searches the "books" array (from carousel.js) by title or author.
-// carousel.js must be loaded before this file in the HTML.
+// search.js - searches the "books" array from carousel.js by title or author
+// (carousel.js must be loaded before this file)
 
-const form = document.getElementById("search-form");
 const input = document.getElementById("search-input");
 const results = document.getElementById("search-results");
 
 function search() {
     const query = input.value.trim().toLowerCase();
 
-    // Empty search box: hide the results
-    if (query === "") {
-        results.classList.remove("show");
-        return;
-    }
-
-    // Keep only the books whose title or author contains what was typed
-    const matches = books.filter(book =>
-        book.title.toLowerCase().includes(query) ||
-        book.author.toLowerCase().includes(query)
-    );
-
-    // Make a card for each match (createCardHTML is in carousel.js)
+    // Make a card for every book whose title or author contains what was typed
     let cardsHTML = "";
-    matches.forEach(book => {
-        cardsHTML += createCardHTML(book);
+    books.forEach(book => {
+        if (book.title.toLowerCase().includes(query) || book.author.toLowerCase().includes(query)) {
+            cardsHTML += createCardHTML(book);
+        }
     });
 
-    if (matches.length === 0) {
-        results.innerHTML = `<p class="search-message">No books found.</p>`;
-    } else {
-        results.innerHTML = `
-            <p class="search-message">Books found: ${matches.length}</p>
-            <div class="search-grid">${cardsHTML}</div>
-        `;
-    }
+    // Show the cards, or a message if there are none
+    results.innerHTML = `<div class="search-grid">${cardsHTML || "No books found."}</div>`;
 
-    results.classList.add("show");
+    // Show the results box only when something is typed
+    results.classList.toggle("show", query !== "");
 }
 
 // Search as the user types
 input.addEventListener("input", search);
 
 // Stop the page reloading when Enter or the Search button is pressed
-form.addEventListener("submit", function (event) {
+document.getElementById("search-form").addEventListener("submit", event => {
     event.preventDefault();
     search();
 });

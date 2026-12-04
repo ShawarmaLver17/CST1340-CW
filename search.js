@@ -1,17 +1,28 @@
-// search.js - searches the "books" array from carousel.js by title or author
+// search.js - searches every book array from carousel.js by title or author
 // (carousel.js must be loaded before this file)
 
 const input = document.getElementById("search-input");
 const results = document.getElementById("search-results");
+
+// All the books on the page in one array
+const allBooks = books.concat(
+    fantasyBooks, scienceFictionBooks, romanceBooks, comedyBooks, adventureBooks,
+    thrillerBooks, worldHistoryBooks, geographyBooks, horrorBooks
+);
 
 function search() {
     const query = input.value.trim().toLowerCase();
 
     // Make a card for every book whose title or author contains what was typed
     let cardsHTML = "";
-    books.forEach(book => {
+    let shownTitles = [];   // remembers which books are already shown, so none appear twice
+    allBooks.forEach(book => {
+        if (shownTitles.length === 5) return;           // already 5 results: stop adding more
+        if (shownTitles.includes(book.title)) return;   // already shown: skip it
+
         if (book.title.toLowerCase().includes(query) || book.author.toLowerCase().includes(query)) {
             cardsHTML += createCardHTML(book);
+            shownTitles.push(book.title);
         }
     });
 

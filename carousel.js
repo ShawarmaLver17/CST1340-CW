@@ -136,9 +136,9 @@ function buildScrollRow(containerId, bookList) {
             <div class="scroll-track">${cardsHTML}</div>
             <button class="arrow" onclick="scrollRow(this, 1)">&#10095;</button>
         </div>
-        //#10094 and #10095 are the codes to make arrow symbols in different directions
+        
     `;
-}
+}//#10094 and #10095 are the codes to make arrow symbols in different directions
 
 // runs when an arrow is clicked: -1 = left, 1 = right
 function scrollRow(button, direction) {

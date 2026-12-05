@@ -7,10 +7,13 @@
         ├──books.dtd  -> defines and validate all xml structure
         ├──books.xsl  -> transforms all xml data, commonly to html
         ├──README.md  -> project info
-        ├──xml_page.css -> styles xml_page
-        ├──background_css -> styles main HTML page
-        ├──genres-section.css -> styles genres section in main HTML page
-        └──images/    -> all cover images stored here
+        ├──css/
+        |   |
+        |   ├──xml_page.css -> styles xml_page
+        |   ├──background_css -> styles main HTML page
+        |   ├──genres-section.css -> styles genres section in main HTML page
+        |
+        └──images/ -> all cover images stored here
 
 # Porject desc:
 **Experimental coursework website for a bookstore, can be used later on for other projects**

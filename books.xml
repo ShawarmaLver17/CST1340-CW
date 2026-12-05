@@ -4,7 +4,6 @@
 
 <!--main root element used-->
 <bookstore>
-
     <!--First book details-->
     <book>
         <title>The Da Vinci Code</title>

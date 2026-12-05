@@ -6,7 +6,7 @@
         <html>
             <head>
                 <title>Our Collection - The Reading Corner</title>
-                <link rel="stylesheet" href="xml_page.css"/>
+                <link rel="stylesheet" href="css/xml_page.css"/>
             </head>
             <body>
                 <main>

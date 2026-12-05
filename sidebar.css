@@ -1,16 +1,21 @@
 /*sidebar styling*/
 /*use margin-bottom to create space below search bar*/
-.search_bar{
+.search-bar{
     margin-bottom: 25px;
+    box-sizing: border-box;
+    width: 100%;
 }
 /*in label, use flex display and gap to space out the elements*/
-.search_form{
+.search-form{
     display: flex;
+    width: 100%;
     gap: 10px;
 }
 /*css styling for input*/
-.search_bar input{
+.search-form input{
     flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
     padding: 12px 6px;
     font-size: 16px;
     font-family: inherit;
@@ -20,12 +25,12 @@
     border-radius: 8px;
 }
 /*changing the appearance of the input field when focused*/
-.search_bar input:focus{
+.search-form input:focus{
     outline: none;
     border-color:#79513b;
 }
 /*button styling*/
-.search-bar button {
+.search-form button {
     padding: 12px 22px;
     font-size: 16px;
     font-family: inherit;
@@ -36,7 +41,7 @@
     cursor: pointer;
 }
 /*css styling for hover effect when mouse pointer moves over button*/
-.search-bar button:hover {
+.search-form button:hover {
     background-color:#79513b;
 }
 /*result box styling (hidden until user searches for something*/

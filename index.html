@@ -6,7 +6,9 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The Reading Corner</title>
         <!--link to css file for background styling-->
-        <link rel="stylesheet" href="background.css">
+        <link rel="stylesheet" href="css/background.css">
+        <!--link to css file for genres section styling-->
+        <link rel="stylesheet" href="css/genres-section.css">
         <!--link to css file for search bar styling-->
         <link rel="stylesheet" href="sidebar.css">
     </head>
@@ -50,7 +52,7 @@
 
                 <!--code for a search bar-->
                 <section class="search-bar">
-                    <form id="search-form" class="search-bar" role="search">
+                    <form id="search-form" class="search-form" role="search">
                         <label for="search-input" class="visually-hidden">Search books</label>
                         <input id="search-input" type="search" placeholder="Search by title or author..." autocomplete="off">
                         <button type="submit">Search</button>
@@ -209,21 +211,37 @@
                 </div>
 
                 <!--code for genre section-->
-                 <h2>Our tailored genres</h2>
-                <section id="genres" class="genres-list">
+                <h2>Our tailored genres</h2>
+                <section id="genres">
                     <h3>We offer a wide variety of literary genres for you to enjoy!</h3>
+                    <p>Click a genre to jump to its collection</p>
                     <ul class="genres-list">
-                        <li>Fantasy</li>
-                        <li>Science Fiction</li>
-                        <li>Romance</li>
-                        <li>Comedy</li>
-                        <li>Adventure</li>
-                        <li>Thriller</li>
-                        <li>World History</li>
-                        <li>Geography</li>
-                        <li>Horror</li>
+                        <li><a href="#genre-fantasy" class="genre-button">Fantasy</a></li>
+                        <li><a href="#genre-science-fiction" class="genre-button">Science Fiction</a></li>
+                        <li><a href="#genre-romance" class="genre-button">Romance</a></li>
+                        <li><a href="#genre-comedy" class="genre-button">Comedy</a></li>
+                        <li><a href="#genre-adventure" class="genre-button">Adventure</a></li>
+                        <li><a href="#genre-thriller" class="genre-button">Thriller</a></li>
+                        <li><a href="#genre-world-history" class="genre-button">World History</a></li>
+                        <li><a href="#genre-geography" class="genre-button">Geography</a></li>
+                        <li><a href="#genre-horror" class="genre-button">Horror</a></li>
                     </ul>
                 </section>
+                <!-- <h2>Our tailored genres</h2> -->
+                <!-- <section id="genres" class="genres-list"> -->
+                    <!-- <h3>We offer a wide variety of literary genres for you to enjoy!</h3> -->
+                    <!-- <ul class="genres-list"> -->
+                        <!-- <li>Fantasy</li> -->
+                        <!-- <li>Science Fiction</li> -->
+                        <!-- <li>Romance</li> -->
+                        <!-- <li>Comedy</li> -->
+                        <!-- <li>Adventure</li> -->
+                        <!-- <li>Thriller</li> -->
+                        <!-- <li>World History</li> -->
+                        <!-- <li>Geography</li> -->
+                        <!-- <li>Horror</li> -->
+                    <!-- </ul> -->
+                <!-- </section> -->
 
                 <!--code for opening bookstore hours table-->
                 <section id="opening-hours">

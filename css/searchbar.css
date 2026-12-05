@@ -1,74 +1,90 @@
-/*sidebar styling*/
-/*use margin-bottom to create space below search bar*/
-.search-bar{
+/* Search bar styling */
+.search-bar {
     margin-bottom: 25px;
     box-sizing: border-box;
     width: 100%;
 }
-/*in label, use flex display and gap to space out the elements*/
-.search-form{
+
+.search-form {
     display: flex;
     width: 100%;
     gap: 10px;
 }
-/*css styling for input*/
-.search-form input{
+
+.search-form input {
     flex: 1;
     min-width: 0;
     box-sizing: border-box;
-    padding: 12px 6px;
+    padding: 12px 14px;
     font-size: 16px;
     font-family: inherit;
-    color:#3e3038;
-    background-color:#ffffff;
+    color: #3e3038;
+    background-color: #ffffff;
     border: 2px solid #d5b99a;
     border-radius: 8px;
 }
-/*changing the appearance of the input field when focused*/
-.search-form input:focus{
+
+.search-form input:focus {
     outline: none;
-    border-color:#79513b;
+    border-color: #79513b;
 }
-/*button styling*/
+
 .search-form button {
     padding: 12px 22px;
     font-size: 16px;
     font-family: inherit;
-    color:#ffffff;
-    background-color:#49382e;
+    color: #ffffff;
+    background-color: #49382e;
     border: none;
     border-radius: 8px;
     cursor: pointer;
 }
-/*css styling for hover effect when mouse pointer moves over button*/
+
 .search-form button:hover {
-    background-color:#79513b;
+    background-color: #79513b;
 }
-/*result box styling (hidden until user searches for something*/
+
+.search-form .btn-clear-search {
+    background-color: #e8dcc8;
+    color: #3e3038;
+    border: 1px solid #d5b99a;
+    padding: 12px 14px;
+}
+
+.search-form .btn-clear-search:hover {
+    background-color: #d5b99a;
+}
+
 .search-results {
     display: none;
     margin-top: 15px;
-    padding: 15px;
-    background-color:#ffffff;
+    padding: 16px;
+    background-color: #ffffff;
     border: 2px solid #d5b99a;
     border-radius: 8px;
 }
-/*show search result when element has the show class*/
+
 .search-results.show {
     display: block;
 }
-/*make search message italic and add 10 pixels of space below container*/
+
 .search-message {
-    margin: 0 0 10px;
+    margin: 0 0 12px;
     font-style: italic;
+    color: #49382e;
 }
-/*control layout of search results*/
+
 .search-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1em;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 14px;
 }
-/*keeps the search label readable by screen readers but invisible on screen*/
+
+.search-grid .card {
+    width: 100%;
+    flex: none;
+}
+
 .visually-hidden {
     position: absolute;
     width: 1px;

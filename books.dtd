@@ -3,9 +3,12 @@
 <!--PCDATA means text content within an ELEMENT-->
 <!--NOTE: dtd is case sensitive-->
 <!ELEMENT bookstore (book+)>
-<!ELEMENT book (title, author, genre, price, ISBN)>
+<!ELEMENT book (title, author, genre, price, ISBN, image?, description?)>
+<!ATTLIST book id ID #REQUIRED>
 <!ELEMENT title (#PCDATA)>
 <!ELEMENT author (#PCDATA)>
 <!ELEMENT genre (#PCDATA)>
 <!ELEMENT price (#PCDATA)>
 <!ELEMENT ISBN (#PCDATA)>
+<!ELEMENT image (#PCDATA)>
+<!ELEMENT description (#PCDATA)>

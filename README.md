@@ -7,6 +7,9 @@
         ├──books.dtd  -> defines and validate all xml structure
         ├──books.xsl  -> transforms all xml data, commonly to html
         ├──README.md  -> project info
+        ├──xml_page.css -> styles xml_page
+        ├──background_css -> styles main HTML page
+        ├──genres-section.css -> styles genres section in main HTML page
         └──images/    -> all cover images stored here
 
 # Porject desc:
@@ -15,11 +18,7 @@
 - **Rename all html instances to "index" -> default conventional homepage filename**
 - **use xml for data storage**
 - **dtd is used to define legal and definite structure and validate xml docxs**
-- **xsl transforms xml data to another format**
-# HTML points to remember:
-- **<div>/</div> is used as section wrapper to group many HTML elements together**
-- **<class="sumthin"> is a name to identify HTML elements to be styled with CSS**
-- **<id="sumthin"> works the same as class but is only used for a unique item and has no duplicates**
+- **xsl transforms xml data to another format, commonly html tables**
 
 
 P.S: Zia will return in Avengers Doomsday

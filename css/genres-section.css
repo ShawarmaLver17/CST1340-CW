@@ -1,0 +1,60 @@
+/*css file to style genres section in main html page*/
+
+/*we styling the genre section id first*/
+#genres{
+    background: transparent; /*existing background remains visible*/
+    padding: 0; /*no internal spacing at all*/
+    margin: 20px 0 35px; /*external spacing around section*/
+}
+/*h3 heading styling*/
+#genres h3{
+    color:#49382e;
+    margin-bottom: 8px;
+}
+/*paragraph styling*/
+#genres p{
+    color: #79513b;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+/*genres list buttons styling*/
+.genres-list{
+    display: grid;
+    padding: 0;
+    margin: 0;
+    gap: 8px; /*gap between the genre buttons*/
+    list-style: none; /*no numbering or bullet points*/
+    grid-template-columns: repeat(3, 1fr) /*we need 3 columns of equal spacing for 9 genres*/
+}
+/*******************************************************************/
+/*p.s BUTTONS CSS NOT WORKING; CHANGE LATER IF THIS IS NOT GOOD*/
+.genres-list li{
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+}
+/*******************************************************************/
+/*styling the button themselves*/
+.genre-button{
+    display: flex;
+    background-color:#49382e;
+    color:#fffdf8;
+    text-align: center;
+    text-decoration: none; /*just plain text*/
+    padding: 12px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.2s ease, color 0.2s ease; /*smooth transition to background color and back when hovered above*/
+}
+/*hovering and keyboard focus styling*/
+.genre-button:hover,
+.genre-button:focus-visible{
+    background-color:#79513b;
+    color:#fffdf8;
+}
+/*in case the webpage is viewed on mobile or smaller screens, adjust styling*/
+@media (max-width: 600px){
+    .genres-list{
+        grid-template-columns: repeat(2, 1fr); /*instead of being say; 3x4, we get a 2x6 format*/
+    }
+}

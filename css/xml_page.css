@@ -1,0 +1,60 @@
+/*background styling*/
+body{
+    background-color: #f8f4ec;
+    color: #3e3038;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    padding: 20px;
+}
+/*we want to center the catalogue horizontally with 35 px distance above*/
+main{
+    max-width: 900px;
+    margin: 35px auto;
+}
+/*catalogue heading styling*/
+h2{
+    color: #79513b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/*style catalogue itself*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf8;
+    font-size: 14px;
+    border: 1px solid #79513b;
+}
+/*style table headings and indiv cells*/
+th,td {
+    border: 1px solid #cbb69f;
+    padding: 10px 12px;
+    text-align: left;
+}
+/*column headings background styling*/
+th{
+    background-color: #49382e;
+    color: white;
+    font-size: 14px;
+}
+/*alter even numbered rows' colours for presentation*/
+tr:nth-child(even) {
+    background-color: #f0e7da;
+}
+/*row highlighted when pointer hovers above*/
+tr:hover{
+    background-color: #e8dcc8;
+}
+/*return to html home page*/
+main a{
+    display: inline-block;
+    margin-top: 20px;
+    color: #79513b;
+    font-weight: bold;
+    text-decoration: none;
+}
+/*make home page link underlined when pointer hovers above*/
+main a:hover{
+    text-decoration: underline;
+}

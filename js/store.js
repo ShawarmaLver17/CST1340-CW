@@ -18,7 +18,7 @@
        { id: 'dracula', title: 'Dracula', author: 'Bram Stoker', genre: 'Horror', price: 9.99, isbn: '9780141439846', image: 'images/dracula.jpg', description: "Told through letters and diary entries, Jonathan Harker and Professor Van Helsing confront Count Dracula's terror spreading from Transylvania to London." },
     { id: 'martian', title: 'The Martian', author: 'Andy Weir', genre: 'Science Fiction', price: 15.99, isbn: '9780553418026', image: 'images/the_martian.jpg', description: 'Stranded alone on Mars after a dust storm, astronaut Mark Watney uses ingenuity, botany, and dark humor to survive until rescue.' },
     { id: 'romeo', title: 'Romeo and Juliet', author: 'William Shakespeare', genre: 'Romance', price: 7.99, isbn: '9780743477116', image: 'images/romeo_and_juliet.jpg', description: "Shakespeare's timeless tragedy of two young star-crossed lovers caught between the bitter feud of the Montague and Capulet families." },
-    { id: 'jurassic', title: 'Jurassic Park', author: 'Michael Crichton', genre: 'Adventure', price: 14.49, isbn: '9780345538987', image: 'images/jurassic_park.jpg', description: "A billionaire's island theme park filled with genetically cloned dinosaurs spirals into chaos when security systems fail." };
+    { id: 'jurassic', title: 'Jurassic Park', author: 'Michael Crichton', genre: 'Adventure', price: 14.49, isbn: '9780345538987', image: 'images/jurassic_park.jpg', description: "A billionaire's island theme park filled with genetically cloned dinosaurs spirals into chaos when security systems fail." }];
 
     let books = [...FALLBACK_BOOKS];
     let selectedGenre = 'all';

@@ -20,7 +20,7 @@
         { id: 'romeo', title: 'Romeo and Juliet', author: 'William Shakespeare', genre: 'Romance', price: 7.99, isbn: '9780743477116', image: 'images/romeo_and_juliet.jpg', description: "Shakespeare's timeless tragedy of two young star-crossed lovers caught between the bitter feud of the Montague and Capulet families." },
         { id: 'jurassic', title: 'Jurassic Park', author: 'Michael Crichton', genre: 'Adventure', price: 14.49, isbn: '9780345538987', image: 'images/jurassic_park.jpg', description: "A billionaire's island theme park filled with genetically cloned dinosaurs spirals into chaos when security systems fail." }
     ];
-
+    
     let books = [...FALLBACK_BOOKS];
     let selectedGenre = 'all';
     let sortBy = 'default';
